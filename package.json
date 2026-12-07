@@ -13,7 +13,7 @@
         "@tailwindcss/typography": "^0.5.20",
         "@vitejs/plugin-vue": "^6.0.11",
         "@vue/server-renderer": "^3.5.46",
-        "axios": "^1.21",
+        "axios": "^1.22",
         "laravel-vite-plugin": "^3.2.1",
         "lodash": "^4.18.1",
         "postcss": "^8.5.33",
